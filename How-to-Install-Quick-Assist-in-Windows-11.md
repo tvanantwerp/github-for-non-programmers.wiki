@@ -10,6 +10,7 @@ According to Microsoft Quick Assist is a Windows application that enables a pers
 
 3. Once you find the app click on Get.
 [If you have previously installed this app and uninstalled later then you will get Install option]
+
 4. Click Yes to Host Process of Windows Service.
 
 5.Quick Assist will start downloading and installed.
